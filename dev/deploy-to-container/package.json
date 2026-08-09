@@ -4,7 +4,7 @@
   "dependencies": {
     "dockerode": "^4.0.6",
     "fs-extra": "^11.3.0",
-    "nanoid": "5.1.5",
+    "nanoid": "5.1.16",
     "nanoid-dictionary": "5.0.0",
     "slugify": "1.6.6",
     "tar": "^7.4.3",
